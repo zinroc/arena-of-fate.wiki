@@ -2,12 +2,14 @@
 ## consciousness
 * damage fraction increased by **vulnerability** of defender
 * damage modified by **power score**
-* regenerated **randomly**
+* regenerated **randomly** 
+
 ## facing
 * regenerated fully at round end
 * damage fraction decreased by **vulnerability** of defender
 * damage modified by **power score**
 * creates **pinned** status when less than 0
+
 ## cardio
 * pay **idle cardio** in **movement** step 
 * pay **initiation cardio** in **initiation** step
