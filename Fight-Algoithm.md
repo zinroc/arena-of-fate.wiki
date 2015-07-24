@@ -3,6 +3,8 @@
 * damage fraction increased by **vulnerability** of defender
 * damage modified by **power score**
 * regenerated **randomly** 
+* fight stopped if <0
+* round winner is one with more consciousness
 
 ## facing
 * regenerated fully at round end
