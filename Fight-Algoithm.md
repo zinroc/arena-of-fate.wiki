@@ -123,6 +123,8 @@
 
 # Skills
 ##Reflex
+* Serves as based when getting reflex score
+
 ##Strength 
 ##Recovery
 ##Chin
