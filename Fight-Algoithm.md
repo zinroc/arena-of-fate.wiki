@@ -75,6 +75,7 @@
 
 ## fumble - defense
 * occurs when gameplan **difficulty** (rand(33/66/99)) is greater than gameplan **experience_as**
+* increases **vulnerability**
 
 ## predict - offense
 * occurs when **experience_against** - opposing gameplan **difficulty** (rand(33/66/99)) is greater than opposing gameplan **experience_as**(100 - rand(33/66/99) > 100)
