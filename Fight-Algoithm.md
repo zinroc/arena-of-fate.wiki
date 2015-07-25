@@ -60,6 +60,11 @@
 
 # Statuses
 
+## dazed 
+* occurs when low on **consciousness**
+* starts consciousness regeneration within a round as function of **recovery**
+* reduces accuracy and reflex score
+
 ## pinned
 * occurs when facing < 0
 * locks fighters **movement** and **initiation score** increase
@@ -140,6 +145,8 @@
 * determines max / starting cardio
 
 ##Heart
+* determines chance to quit against **dazed** **gassed** and **pinned**
+
 ##Accuracy
 * base for accuracy score
 
@@ -150,18 +157,21 @@
 * increases facing damage when in close range
 * increases facing defense when in close range
 * reduces opponents facing recovery when in close range
+* increases cut damage when in close range
 
 ##Pocket
 * improves facing recovery when in medium range
 * increases facing damage when in medium range
 * increases facing defense when in medium range
 * reduces opponents facing recovery when in medium range
+* increases cut damage when in medium range
 
 ##Striking
 * improves facing recovery when at long range
 * increases facing damage when at long range
 * increases facing defense when at long range
 * reduces opponents facing recovery when at long range
+* increases cut damage when in long range
 
 ##Evasion
 * base for evasion score
