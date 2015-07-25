@@ -21,6 +21,16 @@
 
 # State Parameters
 
+## distance
+* **distance** - **optimal range** influences **initiation score** 
+* modified by each fighters **movement**
+* regenerated to 100 at turn end
+
+## movement
+* locked when **pinned** or **gassed**
+* move toward **optimal range **(33/66/99) by distance from **optimal range**/2
+
+
 ## initiation score
 * base is gameplan initiation frequency
 * modified by optimal distance
@@ -73,14 +83,17 @@
 * occurs when **experience_against** - opposing gameplan **difficulty** (rand(33/66/99)) is greater than opposing gameplan **experience_as**(100 - rand(33/66/99) > 100)
 * increases **reflex**
 
-## distance
-* **distance** - **optimal range** influences **initiation score** 
-* modified by each fighters **movement**
-* regenerated to 100 at turn end
+## dodged - defense
+* occurs when evasion score > accuracy
+* temporary - reset after initiation resolved
+* negates all damage to defender
+* allows for counter attack if blocked status also active
 
-## movement
-* locked when **pinned** or **gassed**
-* move toward **optimal range **(33/66/99) by distance from **optimal range**/2
+## blocked - defense
+* occurs when reflex > speed
+* reduces damage taken 
+* temporary - reset after initaition resolved
+* allows for counter attack if dodged status also active
 
 # Gameplan
 
