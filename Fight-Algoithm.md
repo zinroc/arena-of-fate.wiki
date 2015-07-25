@@ -19,6 +19,14 @@
 * regenerate at turn end randomly
 * **gassed** status if cardio less than 0
 
+## bloodied TODO
+* adds injuries at intervals.
+* one of bloodied nose, bloodied vision, bruised leg, bruised torso at interval 1
+* taking more damage at interval 1 may add more injuries
+* interval 2 upgrade interval 1 injury -> broken nose, broken orbital bone, fractured leg, broken rib.
+* interval 3 upgrade -> mask of blood, broken leg, ruptured organ, 
+* interval 4 upgrade -> death
+
 # State Parameters
 
 ## distance
@@ -157,21 +165,21 @@
 * increases facing damage when in close range
 * increases facing defense when in close range
 * reduces opponents facing recovery when in close range
-* increases cut damage when in close range
+* increases bloodied damage when in close range
 
 ##Pocket
 * improves facing recovery when in medium range
 * increases facing damage when in medium range
 * increases facing defense when in medium range
 * reduces opponents facing recovery when in medium range
-* increases cut damage when in medium range
+* increases bloodied damage when in medium range
 
 ##Striking
 * improves facing recovery when at long range
 * increases facing damage when at long range
 * increases facing defense when at long range
 * reduces opponents facing recovery when at long range
-* increases cut damage when in long range
+* increases bloodied damage when in long range
 
 ##Evasion
 * base for evasion score
