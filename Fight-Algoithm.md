@@ -89,13 +89,12 @@
 * occurs when evasion score > accuracy
 * temporary - reset after initiation resolved
 * negates all damage to defender
-* allows for counter attack if **blocked** status also active and not **gassed**
 
 ## blocked - defense
 * occurs when reflex > speed
 * reduces damage taken 
 * temporary - reset after initaition resolved
-* allows for counter attack if **dodged** status also active and not **gassed**
+* allows for counter attack if not **gassed**
 
 # Gameplan
 
