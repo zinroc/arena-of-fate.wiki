@@ -68,6 +68,7 @@
 * occurs when **cardio** < 0
 * reduces **reflex** and **evasion** score 
 * locks fighters **initiation score** increase
+* locks the ability for a fighter to counter
 
 ## fumble - offense
 * occurs when gameplan **difficulty** (rand(33/66/99)) is greater than gameplan **experience_as**
@@ -87,13 +88,13 @@
 * occurs when evasion score > accuracy
 * temporary - reset after initiation resolved
 * negates all damage to defender
-* allows for counter attack if blocked status also active
+* allows for counter attack if **blocked** status also active and not **gassed**
 
 ## blocked - defense
 * occurs when reflex > speed
 * reduces damage taken 
 * temporary - reset after initaition resolved
-* allows for counter attack if dodged status also active
+* allows for counter attack if **dodged** status also active and not **gassed**
 
 # Gameplan
 
