@@ -123,17 +123,49 @@
 
 # Skills
 ##Reflex
-* Serves as based when getting reflex score
+* Serves as base for reflex score
 
-##Strength 
+##Strength
+* base for power score
+
 ##Recovery
+* speed of recovery while gassed
+* modifies cardio recovery between rounds
+* modifies consciousness recovery between rounds
+
 ##Chin
+* modifies fraction of damage to consciousness
+
 ##Endurance
+* determines max / starting cardio
+
 ##Heart
 ##Accuracy
+* base for accuracy score
+
 ##Fortitude
+
 ##Grappling
+* improves facing recovery when in close range
+* increases facing damage when in close range
+* increases facing defense when in close range
+* reduces opponents facing recovery when in close range
+
 ##Pocket
+* improves facing recovery when in medium range
+* increases facing damage when in medium range
+* increases facing defense when in medium range
+* reduces opponents facing recovery when in medium range
+
 ##Striking
+* improves facing recovery when at long range
+* increases facing damage when at long range
+* increases facing defense when at long range
+* reduces opponents facing recovery when at long range
+
 ##Evasion
+* base for evasion score
+
 ##Speed 
+* base for speed score
+* base for power score
