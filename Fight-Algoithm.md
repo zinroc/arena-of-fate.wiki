@@ -85,10 +85,12 @@
 
 ## fumble - offense
 * occurs when gameplan **difficulty** (rand(33/66/99)) is greater than gameplan **experience_as**
+* takes away gameplan bonuses to skills
 
 ## fumble - defense
 * occurs when gameplan **difficulty** (rand(33/66/99)) is greater than gameplan **experience_as**
 * increases **vulnerability**
+* takes away gameplan bonuses to skills
 
 ## predict - offense
 * occurs when **experience_against** - opposing gameplan **difficulty** (rand(33/66/99)) is greater than opposing gameplan **experience_as**(100 - rand(33/66/99) > 100)
@@ -132,7 +134,7 @@
 * **distance** - **optimal range** influences **initiation score** 
 
 ## skill bonuses 
-* does nothing
+* bonuses increase value of named **skills**.
 
 # Skills
 ##Reflex
