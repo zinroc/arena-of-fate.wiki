@@ -6,7 +6,7 @@
 * fight stopped if <0
 * round winner is one with more consciousness
 
-## facing
+## positioning
 * regenerated fully at round end
 * damage fraction decreased by **vulnerability** of defender
 * damage modified by **power score**
@@ -62,7 +62,7 @@
 ##vulnerability
 * fractions damage taken by defender
 * high vulnerability increases fraction of damage going to consciousness
-* low vulnerability increases fraction of damage going to facing
+* low vulnerability increases fraction of damage going to positioning
 * increased with **fumble** status
 * increased with **gassed** status
 
@@ -74,7 +74,7 @@
 * reduces accuracy and reflex score
 
 ## pinned
-* occurs when facing < 0
+* occurs when positioning < 0
 * locks fighters **movement** and **initiation score** increase
 
 ## gassed
@@ -163,24 +163,24 @@
 ##Fortitude
 
 ##Grappling
-* improves facing recovery when in close range
-* increases facing damage when in close range
-* increases facing defense when in close range
-* reduces opponents facing recovery when in close range
+* improves positioning recovery when in close range
+* increases positioning damage when in close range
+* increases positioning defense when in close range
+* reduces opponents positioning recovery when in close range
 * increases bloodied damage when in close range
 
 ##Pocket
-* improves facing recovery when in medium range
-* increases facing damage when in medium range
-* increases facing defense when in medium range
-* reduces opponents facing recovery when in medium range
+* improves positioning recovery when in medium range
+* increases positioning damage when in medium range
+* increases positioning defense when in medium range
+* reduces opponents positioning recovery when in medium range
 * increases bloodied damage when in medium range
 
 ##Striking
-* improves facing recovery when at long range
-* increases facing damage when at long range
-* increases facing defense when at long range
-* reduces opponents facing recovery when at long range
+* improves positioning recovery when at long range
+* increases positioning damage when at long range
+* increases positioning defense when at long range
+* reduces opponents positioning recovery when at long range
 * increases bloodied damage when in long range
 
 ##Evasion
