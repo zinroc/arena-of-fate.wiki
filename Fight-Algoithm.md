@@ -16,7 +16,8 @@
 ## cardio
 * pay **idle cardio** in **movement** step 
 * pay **initiation cardio** in **initiation** step
-* regenerate at turn end randomly
+* regenerate at turn end based on **recovery**
+* starting and max determined by **endurance**
 * **gassed** status if cardio less than 0
 
 ## bloodied TODO
