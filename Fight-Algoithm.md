@@ -2,7 +2,8 @@
 ## consciousness
 * damage fraction increased by **vulnerability** of defender
 * damage modified by **power score**
-* regenerated **randomly** 
+* regenerated based on **recovery** at round end
+* regenerated based on **recovery** when **dazed**
 * fight stopped if <0
 * round winner is one with more consciousness
 
