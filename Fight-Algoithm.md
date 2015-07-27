@@ -12,7 +12,7 @@
 * damage fraction decreased by **vulnerability** of defender
 * damage modified by **power score**
 * creates **pinned** status when less than 0
-* regen randomly within round
+* regenerated based on **grappling/pocket/striking** depending on **range**
 
 ## cardio
 * pay **idle cardio** in **movement** step 
