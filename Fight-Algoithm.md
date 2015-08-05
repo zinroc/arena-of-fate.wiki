@@ -31,6 +31,7 @@
 
 # Injuries
 * increases chance to quit
+* Doctor stoppages at lvl 3-4
 
 ## Nose
 * Level 1 - bloody nose
