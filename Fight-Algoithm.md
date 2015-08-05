@@ -21,13 +21,57 @@
 * starting and max determined by **endurance**
 * **gassed** status if cardio less than 0
 
-## bloodied TODO
+## bloodied 
 * adds injuries at intervals.
 * one of bloodied nose, bloodied vision, bruised leg, bruised torso at interval 1
 * taking more damage at interval 1 may add more injuries
 * interval 2 upgrade interval 1 injury -> broken nose, broken orbital bone, fractured leg, broken rib.
 * interval 3 upgrade -> mask of blood, broken leg, ruptured organ, 
 * interval 4 upgrade -> death
+
+# Injuries
+* increases chance to quit
+
+## Nose
+* Level 1 - bloody nose
+* Level 2 - broken nose
+* Level 3 - missing nose
+* Level 4 - death
+* reduces cardio regen between rounds
+
+## Eyes
+* Level 1 - bloodied vision
+* Level 2 - broken orbital
+* Level 3 - mask of blood
+* Level 4 - death
+* reduces reflex and accuracy
+
+## body
+* Level 1 - bruised torso 
+* Level 2 - broken rib
+* Level 3 - ruptured organ
+* Level 4 - death
+* reduces cardio regen within a round and positioning regen at close range
+
+## legs
+* Level 1 - bruised leg
+* Level 2 - fractured leg
+* Level 3 - leg piercing out
+* Level 4 - death
+* reduces movement
+
+## hands
+* Level 1 - sprained finger
+* Level 2 - broken hand
+* Level 3 - finger piercing out
+* Level 4 - death
+
+## feet
+* Level 1 - sprained ankle
+* Level 2 - broken foot
+* Level 3 - ankle ripped open
+* Level 4 - death
+* reduces movement and positioning regen at medium or far range
 
 # State Parameters
 
