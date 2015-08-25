@@ -271,6 +271,6 @@ $scope.corner[side][modifier] and $scope.animations[side][animation] initiated i
 
 ##Shield Smash
 * Activates inside @checkDuringInitTechniques() which turns on corner[side].shield_smash 
-* @resolveShieldSmash called in @resolveInitiation which applies cardioDMG + cardio cost when target blocks
-* does cardio damage based on power score
-* can be modified by Flying
+* @resolveShieldSmash called in @resolveInitiation which applies cardioDMG + cardio cost when target blocks 
+* corner[side].shield_smash turned off in @resolveShieldSmash and @resetTechniques
+* does cardio damage based on power score (can be modified by Flying)
