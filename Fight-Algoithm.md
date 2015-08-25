@@ -260,4 +260,5 @@ $scope.corner[side][modifier] and $scope.animations[side][animation]initiated in
 
 ##Unstoppable Frenzy 
 * Activates inside @checkPostDamageTech() when major bloodied damage taken while under Blood Lust or dealing major bloodied damage while under Blood Rage
-* Deactivates after 20 cycles inside resetTechniques()
+* Prevents consciousness damage inside @dealDamage and quit inside @checkQuit
+* Deactivates after 20 cycles inside resetTechniques() and sets vitals[side].cardio = 0
