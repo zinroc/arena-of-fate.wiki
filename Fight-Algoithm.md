@@ -243,7 +243,7 @@
 * Animation Indexes in $scope.techAnimations() and initiated in $scope.animations with .value=false in @initializeFight
 * Animations ended inside @end Animation
 * techniques with modifiers added to $scope.modifiers and tracked with $scope.corner[side][modifier]
-$scope.corner[side][modifier] and $scope.animations[side][animation]initiated in respective on functions (see specific technique)
+$scope.corner[side][modifier] and $scope.animations[side][animation] initiated in respective on functions (see specific technique)
 * Active techniques .id .name .exp get placed into $scope.activeTechniques[side][slot] inside @initializeCornerStrategy
 * initiated corner[side][mod] as false inside @reset and @initializeCornerStrategy
 * Monitoring of tech modifiers status done in @getModifierValue
@@ -262,3 +262,9 @@ $scope.corner[side][modifier] and $scope.animations[side][animation]initiated in
 * Activates inside @checkPostDamageTech() when major bloodied damage taken while under Blood Lust or dealing major bloodied damage while under Blood Rage
 * Prevents consciousness damage inside @dealDamage and quit inside @checkQuit
 * Deactivates after 20 cycles inside resetTechniques() and sets vitals[side].cardio = 0
+
+##Flying
+* Activates inside @checkDuringInitTechniques() as first function when passing @conditionCheck and @techRangeCheck
+* Enters "flying" and travels far -> medium -> close range until technique found in @findFlyAbility.
+* increases power score and entertainment value of that technique
+* skips that technique when finishing checkDuringInitTechniques() and TODO checkReplaceInitTechnqiues() 
