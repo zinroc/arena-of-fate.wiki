@@ -120,6 +120,10 @@
 * starts consciousness regeneration within a round as function of **recovery**
 * reduces accuracy and reflex score
 
+## stunned
+* Can be stunned by Jumping Strike
+* cannot recover facing, gain initiation score or move while stunned
+
 ## pinned
 * occurs when positioning < 0
 * locks fighters **movement** and **initiation score** increase
@@ -274,3 +278,8 @@ $scope.corner[side][modifier] and $scope.animations[side][animation] initiated i
 * @resolveShieldSmash called in @resolveInitiation which applies cardioDMG + cardio cost when target blocks 
 * corner[side].shield_smash turned off in @resolveShieldSmash and @resetTechniques
 * does cardio damage based on power score (can be modified by Flying)
+
+##Jumping Strike
+* Activates inside @checkDuringInitTechniques() which turns on corner[side].jumping_strike
+* corner[side].jumping_strike turned off if initiation dodged
+* turns on 
