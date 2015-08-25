@@ -236,3 +236,28 @@
 ##Speed 
 * base for speed score
 * base for power score
+
+#Techniques
+
+##INIT
+* Animation Indexes in $scope.techAnimations() and initiated in $scope.animations with .value=false in @initializeFight
+* Animations ended inside @end Animation
+* techniques with modifiers added to $scope.modifiers and tracked with $scope.corner[side][modifier]
+$scope.corner[side][modifier] and $scope.animations[side][animation]initiated in respective on functions (see specific technique)
+* Active techniques .id .name .exp get placed into $scope.activeTechniques[side][slot] inside @initializeCornerStrategy
+* initiated corner[side][mod] as false inside @reset and @initializeCornerStrategy
+* Monitoring of tech modifiers status done in @getModifierValue
+
+##Blood Lust
+* Activates inside @checkPostDamageTech() when dealing sufficient bloodied damage and passing @conditionCheck
+* Deactivates when initiating and target dodges inside @resolveInitiation or target fully blocks inside @evaluateBlock or initiation does insufficient bloodied damage inside @checkBloodlust or fails @conditionCheck
+* Adds 1.5x to strength inside @getPowerScore()
+
+##Blood Rage 
+* Activates inside @checkPostDamangeTech() when accepting sufficient bloodied damage and passing @conditionCheck
+* Deactivates after 15 cycles inside unless renewed
+* Adds 1.5x to cardio regen inside @regenCardio(between rounds) and @stallForCardio(inside round)
+
+##Unstoppable Frenzy 
+* Activates inside @checkPostDamageTech() when major bloodied damage taken while under Blood Lust or dealing major bloodied damage while under Blood Rage
+* Deactivates after 20 cycles inside resetTechniques()
