@@ -268,3 +268,9 @@ $scope.corner[side][modifier] and $scope.animations[side][animation] initiated i
 * Enters "flying" and travels far -> medium -> close range until technique found in @findFlyAbility.
 * increases power score and entertainment value of that technique
 * skips that technique when finishing checkDuringInitTechniques() and TODO checkReplaceInitTechnqiues() 
+
+##Shield Smash
+* Activates inside @checkDuringInitTechniques() which turns on corner[side].shield_smash 
+* @resolveShieldSmash called in @resolveInitiation which applies cardioDMG + cardio cost when target blocks
+* does cardio damage based on power score
+* can be modified by Flying
