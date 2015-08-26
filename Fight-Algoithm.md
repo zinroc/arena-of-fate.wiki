@@ -122,7 +122,7 @@
 
 ## stunned
 * Can be stunned by Jumping Strike
-* cannot recover facing, gain initiation score or move while stunned
+* cannot recover **positioning**, gain **initiation score** or **move** while **stunned**
 
 ## pinned
 * occurs when positioning < 0
@@ -281,11 +281,18 @@ $scope.corner[side][modifier] and $scope.animations[side][animation] initiated i
 
 ##Jumping Strike
 * Activates inside @checkDuringInitTechniques() which turns on corner[side].jumping_strike and animations[side][jumping_strike].value
-* corner[side].jumping_strike turned off if initiation dodged
+* corner[side].jumping_strike turned off if initiation dodged and @resetTechniques
 * turns on corner[side].stunned otherwise
 * corner[side].stunned turns off inside resetTempCombatMods
+* Can be modified by flying
 
 ##Maul 
 * Activates inside @checkDuringInitTechniques() turning on corner[side].maul and animations[side].maul.value
-* corner[side].maul turned off if dodged
+* corner[side].maul turned off if dodged and @resetTechniques
 * increase Power by 1.3 and increase chance to quit by 15%. 
+
+##Burning Strike
+* Activates inside @checkDuringInitTechniques() turning on corner[side].burning_strike and animation[side].burning_strike.value
+* corner[side].burning_strike turned off if dodged or fully blocked and @resolveBurningStrike
+* converts a portion of bloodied damage to consciousness damage and deals burning damage
+* can be modified by flying
