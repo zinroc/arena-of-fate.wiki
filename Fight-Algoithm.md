@@ -280,6 +280,7 @@ $scope.corner[side][modifier] and $scope.animations[side][animation] initiated i
 * does cardio damage based on power score (can be modified by Flying)
 
 ##Jumping Strike
-* Activates inside @checkDuringInitTechniques() which turns on corner[side].jumping_strike
+* Activates inside @checkDuringInitTechniques() which turns on corner[side].jumping_strike and animations[side][jumping_strike].value
 * corner[side].jumping_strike turned off if initiation dodged
-* turns on 
+* turns on corner[side].stunned otherwise
+* corner[side].stunned turns off inside resetTempCombatMods
