@@ -284,3 +284,9 @@ $scope.corner[side][modifier] and $scope.animations[side][animation] initiated i
 * corner[side].jumping_strike turned off if initiation dodged
 * turns on corner[side].stunned otherwise
 * corner[side].stunned turns off inside resetTempCombatMods
+
+##Maul 
+* Activates inside @checkRepalceInitTechniques() turning on corner[side].maul and animations[side].maul.value
+* predict & fumble do not occur in @checkReplaceInitTechniques()
+* corner[side].maul turned off if dodged
+* increase Power by 1.5 and increase chance to quit by 15%. 
