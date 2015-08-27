@@ -245,7 +245,7 @@
 
 ##newTechIntro - follow this when adding a new technique
 * add to $scope.techAnimations
-* techniques with modifiers add to $scope.modifiers
+* techniques with modifiers add to $scope.modifiers and INIT inside initializeFight() and off side @resetTempCombatMods
 * add INIT to $scope.initializeTechniques()
 * Add to @checkPostDamageTech() or @checkDuringInitTechniques() as appropriate (add skipAbility clause if it can be modified with "Flying") + may turn on animation here
 * add to $scope.checkList and $scope.checklistItems as appropriate
@@ -311,5 +311,10 @@ $scope.corner[side][modifier] and $scope.animations[side][animation] initiated i
 ## Suffications
 * activates inside @checkDuringInitTechniques()
 * turned off if dodged or @resetTechniques
-* Deals additional cardio damage to pinned opponent
+* Deals  cardio damage to pinned opponent inside @resolveSuffication
 * damage increased by poison - checklist[side][poison]
+
+## Venom spit
+* activates inside @checkDuringInitTechniques()
+* turned off if dodged or fully blocked or @resetTechniques
+* adds to checklist[target].poison inside @resolveVenomSpit if any bloodied damage done
