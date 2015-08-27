@@ -243,13 +243,24 @@
 
 #Techniques
 
+##newTechIntro - follow this when adding a new technique
+* add to $scope.techAnimations
+* techniques with modifiers add to $scope.modifiers
+* add INIT to $scope.initializeTechniques()
+* Add to @checkPostDamageTech() or @checkDuringInitTechniques() as appropriate (add skipAbility clause if it can be modified with "Flying") + may turn on animation here
+* add to $scope.checkList and $scope.checklistItems as appropriate
+* Add to @doTechChecks() (see if the SHIELD BASH clause exists)
+* create @resolveTech() if/where approriate + may turn on animation here
+* add animation art to img2
+
+
 ##INIT
-* Animation Indexes in $scope.techAnimations() and initiated in $scope.animations with .value=false in @initializeFight
+* Animation Indexes in $scope.techAnimations and initiated in $scope.animations with .value=false in @initializeFight
 * Animations ended inside @end Animation
 * techniques with modifiers added to $scope.modifiers and tracked with $scope.corner[side][modifier]
 $scope.corner[side][modifier] and $scope.animations[side][animation] initiated in respective on functions (see specific technique)
 * Active techniques .id .name .exp get placed into $scope.activeTechniques[side][slot] inside @initializeCornerStrategy
-* initiated corner[side][mod] as false inside @reset and @initializeCornerStrategy
+* initiated corner[side][tech.name] as false inside @initializeTechniques 
 * Monitoring of tech modifiers status done in @getModifierValue
 
 ##Blood Lust
@@ -271,12 +282,12 @@ $scope.corner[side][modifier] and $scope.animations[side][animation] initiated i
 * Activates inside @checkDuringInitTechniques() as first function when passing @conditionCheck and @techRangeCheck
 * Enters "flying" and travels far -> medium -> close range until technique found in @findFlyAbility.
 * increases power score and entertainment value of that technique
-* skips that technique when finishing checkDuringInitTechniques() and TODO checkReplaceInitTechnqiues() 
+* skips that technique when finishing checkDuringInitTechniques()  
 
 ##Shield Smash
 * Activates inside @checkDuringInitTechniques() which turns on corner[side].shield_smash 
 * @resolveShieldSmash called in @resolveInitiation which applies cardioDMG + cardio cost when target blocks 
-* corner[side].shield_smash turned off in @resolveShieldSmash and @resetTechniques
+* corner[side].shield_smash turned off in @resetTechniques
 * does cardio damage based on power score (can be modified by Flying)
 
 ##Jumping Strike
@@ -293,6 +304,12 @@ $scope.corner[side][modifier] and $scope.animations[side][animation] initiated i
 
 ##Burning Strike
 * Activates inside @checkDuringInitTechniques() turning on corner[side].burning_strike and animation[side].burning_strike.value
-* corner[side].burning_strike turned off if dodged or fully blocked and @resolveBurningStrike
+* corner[side].burning_strike turned off if dodged or fully blocked or inside @resetTechniques
 * converts a portion of bloodied damage to consciousness damage and deals burning damage
 * can be modified by flying
+
+## Suffications
+* activates inside @checkDuringInitTechniques()
+* turned off if dodged or @resetTechniques
+* Deals additional cardio damage to pinned opponent
+* damage increased by poison - checklist[side][poison]
