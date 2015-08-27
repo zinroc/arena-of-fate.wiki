@@ -318,3 +318,10 @@ $scope.corner[side][modifier] and $scope.animations[side][animation] initiated i
 * activates inside @checkDuringInitTechniques()
 * turned off if dodged or fully blocked or @resetTechniques
 * adds to checklist[target].poison inside @resolveVenomSpit if any bloodied damage done
+
+## Cobra Strike
+* activates inside @checkDuringInitTechniques()
+* turned off if dodged or fully blocked or @resetTechniques
+* goes to close range even if blocked or dodged inside of @checkTechCobraStrike
+* pins opponent and turns on opponents corner[side].poison_catalyst which turns off in @resetTempCombatMods when opponent not pinned
+* .poison_catalyst increases poison damage 3x
