@@ -325,3 +325,7 @@ $scope.corner[side][modifier] and $scope.animations[side][animation] initiated i
 * goes to close range even if blocked or dodged inside of @checkTechCobraStrike
 * pins opponent and turns on opponents corner[side].poison_catalyst which turns off in @resetTempCombatMods when opponent not pinned
 * .poison_catalyst increases poison damage 3x
+
+## Memorizing Gaze 
+* activates inside @checkDuringInitTechniques() and runs out in 15 cycles in @resetTechniques
+* prevents target from moving and lowers their evasion. 
