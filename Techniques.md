@@ -103,6 +103,6 @@ $scope.corner[side][modifier] and $scope.animations[side][animation] initiated i
 * activates inside @checkDuringInitTechniques()
 * stops reduces defenders evasion and reflex to 0.
 
-## Brilliant Auro
+## Brilliant Aura
 * activates inside @checkDuringInitTechniques()
 * makes opponent blinded - reduced accuracy and reflex
