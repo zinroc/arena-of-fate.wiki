@@ -329,3 +329,11 @@ $scope.corner[side][modifier] and $scope.animations[side][animation] initiated i
 ## Memorizing Gaze 
 * activates inside @checkDuringInitTechniques() and runs out in 15 cycles in @resetTechniques
 * prevents target from moving and lowers their evasion. 
+
+## Prayer of Fortitude
+* activates inside @noInitTechniques
+* heals consciousness if timer.noInit > 2. 
+
+## Turtle
+* activates inside @checkDuringInitTechniques()
+* increases reflex while gassed
