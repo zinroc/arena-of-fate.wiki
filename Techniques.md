@@ -94,3 +94,7 @@ $scope.corner[side][modifier] and $scope.animations[side][animation] initiated i
 ## Turtle
 * activates inside @checkDuringInitTechniques()
 * increases reflex while gassed
+
+##Embarrass 
+* activates inside @checkDuringInitTechniques()
+* increases opponents chance to quit by 5%.
