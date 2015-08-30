@@ -98,3 +98,7 @@ $scope.corner[side][modifier] and $scope.animations[side][animation] initiated i
 ##Embarrass 
 * activates inside @checkDuringInitTechniques()
 * increases opponents chance to quit by 5%.
+
+## Overwhelm
+* activates inside @checkDuringInitTechniques()
+* stops reduces defenders evasion and reflex to 0.
