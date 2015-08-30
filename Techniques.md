@@ -106,3 +106,12 @@ $scope.corner[side][modifier] and $scope.animations[side][animation] initiated i
 ## Brilliant Aura
 * activates inside @checkDuringInitTechniques()
 * makes opponent blinded - reduced accuracy and reflex
+
+## Evasive Strikes
+* activates inside @checkDuringInitTechniques()
+* resolves inside @resolveEvasiveStrikes
+* prevents opponent from countering
+
+## Taunt
+* activates inside @checkAnyTimeTechniques()
+* adds 1.5x initIncrease inside @initiation of opponent
