@@ -123,3 +123,7 @@ $scope.corner[side][modifier] and $scope.animations[side][animation] initiated i
 ## Fient
 * activates inside @checkPreInitTechniques()
 * when active and successful enters @resolveInitiation early
+
+## Divine Intervention
+* activates inside @checkAnyTimeTechniques() after doing 10 holy techniques
+* restores all vitals to full
