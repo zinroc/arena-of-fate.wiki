@@ -115,3 +115,11 @@ $scope.corner[side][modifier] and $scope.animations[side][animation] initiated i
 ## Taunt
 * activates inside @checkAnyTimeTechniques()
 * adds 1.5x initIncrease inside @initiation of opponent
+
+## Advancing Wall
+* activates inside @checkDuringInittechniques()
+* does facing damage and enters close range
+
+## Fient
+* activates inside @checkPreInitTechniques()
+* when active and successful enters @resolveInitiation early
